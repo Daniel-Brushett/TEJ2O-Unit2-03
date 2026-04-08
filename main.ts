@@ -7,8 +7,8 @@
 */
 
 // variable
-let number1 = 8
-let number2 = 2
+const number1 = 8
+const number2 = 2
 let answer = 0
 
 basic.showIcon(IconNames.Happy)

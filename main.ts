@@ -2,6 +2,7 @@
  *
  * Created by: Daniel Brushett
  * Created on: March 10th 2026
+ * TEJ2O - #2-03
  * This program does mathematic equations (all 4)
 */
 
